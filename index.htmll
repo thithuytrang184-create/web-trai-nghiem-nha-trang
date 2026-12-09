@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Trải Nghiệm Nha Trang</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f8fb;
+      color: #2d3748;
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      text-align: center;
+      padding: 65px 20px;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 2.3em;
+    }
+    header p {
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1.1em;
+      opacity: 0.95;
+    }
+    nav {
+      background-color: #023e8a;
+      text-align: center;
+      padding: 14px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 18px;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #90e0ef;
+    }
+    main {
+      max-width: 820px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+    .day-card {
+      background: white;
+      padding: 28px 30px;
+      margin-bottom: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 119, 182, 0.08);
+    }
+    .day-card h2 {
+      color: #0077b6;
+      margin-top: 0;
+      border-bottom: 2px solid #e0f4fc;
+      padding-bottom: 10px;
+    }
+    .timeline {
+      border-left: 3px solid #00b4d8;
+      padding-left: 22px;
+      margin-left: 10px;
+    }
+    .event {
+      position: relative;
+      margin-bottom: 22px;
+    }
+    .event:last-child {
+      margin-bottom: 0;
+    }
+    .event::before {
+      content: "";
+      position: absolute;
+      left: -30px;
+      top: 6px;
+      width: 13px;
+      height: 13px;
+      background-color: #0077b6;
+      border: 3px solid #e0f4fc;
+      border-radius: 50%;
+    }
+    .time {
+      display: inline-block;
+      background-color: #e0f7fa;
+      color: #0077b6;
+      font-weight: bold;
+      font-size: 0.9em;
+      padding: 2px 10px;
+      border-radius: 15px;
+      margin-bottom: 6px;
+    }
+    .event h3 {
+      margin: 4px 0 6px;
+      font-size: 1.15em;
+      color: #1a202c;
+    }
+    .event p {
+      margin: 0;
+      color: #4a5568;
+    }
+    .memory-box {
+      background-color: #fff8e7;
+      border-left: 4px solid #f59e0b;
+      padding: 16px 20px;
+      border-radius: 0 10px 10px 0;
+      margin-top: 20px;
+    }
+    .memory-box strong {
+      color: #b45309;
+    }
+    footer {
+      background-color: #023e8a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hành Trình Trải Nghiệm Nha Trang 🌊</h1>
+    <p>Chuyến đi từ Đà Lạt xuống Nha Trang: Học tập, vui chơi và những kỷ niệm đẹp.</p>
+  </header>
+
+  <nav>
+    <a href="#ngay-1">Ngày 1: Trải nghiệm-hướng nghiệm tại đại học Khánh Hòa và Vinpearl</a>
+    <a href="#ngay-2">Ngày 2: Tìm hiểu về Gạc Ma, tri ân các chiến sĩ và khám phá các nghề truyền thống tại Làng Nghề Trường Sơn</a>
+    <a href="#ky-niem">Kỷ Niệm Đáng Nhớ</a>
+  </nav>
+
+  <main>
+    <!-- NGÀY 1 -->
+    <section id="ngay-1" class="day-card">
+      <h2>📅 Ngày 1: Trải nghiệm-hướng nghiệm tại đại học Khánh Hòa và Vinpearl</h2>
+      <div class="timeline">
+        <div class="event">
+          <span class="time">07:00 Sáng</span>
+          <h3>Xuất phát từ Đà Lạt & Ghé trạm dừng chân</h3>
+          <p>Cả đoàn chính thức khởi hành từ lúc 7h sáng, hướng về biển Nha Trang. Trên đường đi, xe ghé trạm dừng chân để mọi người nghỉ ngơi.</p>
+        </div>
+
+        <div class="event">
+          <span class="time">11:00 Trưa</span>
+          <h3>Trải nghiệm hướng nghiệp tại Đại học Khánh Hòa</h3>
+          <p>Đến nơi khoảng 11h, chúng mình có buổi tham quan và trải nghiệm hướng nghiệp tại Đại học Khánh Hòa. Đây là dịp để tìm hiểu rõ hơn về môi trường đại học, ngành nghề và định hướng tương lai.</p>
+        </div>
+
+        <div class="event">
+          <span class="time">12:00 Trưa</span>
+          <h3> Dùng bữa trưa tại nhà hàng </h3>
+          <p>Kết thúc hoạt động tại trường, tập thể lớp 12a4 cùng nhau dùng bữa trưa, nghỉ ngơi để chuẩn bị buổi chiều sang địa điểm mới.</p>
+        </div>
+
+        <div class="event">
+          <span class="time">13:00 – 22:00 Tối</span>
+          <h3> Di chuyển sang Vinpearl bằng cáp treo và vui chơi </h3>
+          <p> lớp di chuyển lên cáp treo ngắm toàn cảnh biển từ trên cao để sang Vinpearl. Tại đây, chúng mình thỏa sức vui chơi các trò cảm giác mạnh, thưởng thức màn biểu diễn <strong>nhạc nước</strong> sôi động, đắm chìm trong siêu phẩm thực cảnh <strong>Tata Show</strong> và khép lại bằng màn <strong>bắn pháo hoa</strong> rực rỡ đến tận 22h.</p>
+        </div>
+
+        <div class="event">
+          <span class="time">22:30 Đêm</span>
+          <h3>Về khách sạn ăn uống và nghỉ ngơi</h3>
+          <p>Rời đảo trở về đất liền, khoảng 22h30 cả đoàn về tới khách sạn, cùng nhau ăn khuya nhẹ nhàng và nghỉ ngơi sau một ngày dài hoạt động.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NGÀY 2 -->
+    <section id="ngay-2" class="day-card">
+      <h2>📅 Ngày 2: Khám phá Lịch Sử và Nét Đẹp Làng Nghề</h2>
+      <div class="timeline">
+        <div class="event">
+          <span class="time">Buổi sáng</span>
+          <h3>Dâng hương tưởng niệm tại Khu tưởng niệm Gạc Ma</h3>
+          <p>Sáng hôm sau, đoàn di chuyển sang khu vực bán đảo Cam Ranh để dâng hương tại Khu tưởng niệm chiến sĩ Gạc Ma. Sau lễ dâng hương, cả đoàn cùng đi ăn trưa.</p>
+        </div>
+
+        <div class="event">
+          <span class="time">Đầu giờ chiều</span>
+          <h3>Tham quan và Giao lưu tại Làng nghề Trường Sơn</h3>
+          <p>Buổi chiều, đoàn ghé thăm Làng nghề Trường Sơn để tìm hiểu các nghề thủ công truyền thống của địa phương và tham gia giao lưu văn nghệ vô cùng vui vẻ.</p>
+        </div>
+
+        <div class="event">
+          <span class="time">15:00 Chiều</span>
+          <h3>Lên đường trở về Đà Lạt và Sự cố đáng nhớ</h3>
+          <p>Khoảng 15h, xe lăn bánh đưa cả đoàn quay về Đà Lạt. Trên đường về, xe bất ngờ gặp sự cố <strong>nổ lốp</strong> giữa đường. Dù có chút gián đoạn ngoài ý muốn, nhưng nhờ sự bình tĩnh của bác tài và tinh thần gắn kết của mọi người, sự cố ấy lại trở thành một kỷ niệm "có một không hai" của chuyến đi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GÓC CẢM XÚC -->
+    <section id="ky-niem" class="day-card">
+      <h2>✨ Lời Kết Cho Chuyến Đi</h2>
+      <p>Hai ngày trôi qua thật nhanh với đủ mọi cung bậc cảm xúc: từ sự nghiêm túc trong buổi hướng nghiệp, sự phấn khích dưới ánh pháo hoa Vinpearl, lòng biết ơn tại Gạc Ma cho đến tiếng cười rộn rã ở Làng nghề Trường Sơn.</p>
+      <div class="memory-box">
+        <strong>💭 Kỷ niệm nhớ mãi:</strong> Chuyến đi nào cũng sẽ đẹp theo cách riêng, và đôi khi chính những sự cố bất ngờ như lần nổ lốp xe trên đường về Đà Lạt lại là điều khiến chúng ta nhớ về nhau lâu nhất!
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Được viết bởi Thùy Trang, Bảo Trân,Thiên Hương •  Hành trình trải nghiệm Nha Trang 2026</p>
+  </footer>
+
+</body>
+</html>
